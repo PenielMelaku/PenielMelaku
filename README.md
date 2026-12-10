@@ -51,7 +51,7 @@
   <img src="https://img.shields.io/badge/OWASP-0d1117?style=for-the-badge&logo=owasp&logoColor=4DFF9D" alt="OWASP" />
   <img src="https://img.shields.io/badge/MITRE_ATTACK-0d1117?style=for-the-badge&logo=mitre&logoColor=4DFF9D" alt="MITRE ATT&CK" />
 </p>
-t
+
 ---
 
 ## Current Focus
