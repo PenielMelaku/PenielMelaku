@@ -27,7 +27,7 @@ t
 - I build automation and tools that scale recon and analysis workflows.  
 - Confident, disciplined.
 
-
+t
 ## Tech Stack
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=4DFF9D" alt="Python" />
